@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    background: linear-gradient(135deg, #74ebd5, #acb6e5);
+    font-family: 'Poppins', sans-serif;
+}
+
+h3 {
+    text-align: center;
+    background: #003049;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+table {
+    background: white;
+    padding: 25px;
+    width: 650px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+td {
+    padding: 8px;
+}
+
+input, select {
+    width: 95%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+input:focus, select:focus {
+    border-color: #003049;
+    outline: none;
+}
+
+.btn {
+    background: #003049;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #1d3557;
+}
+
+.error {
+    color: red;
+    font-size: 13px;
+}
